@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duy Uptrend VIP - Tín Hiệu Giao Dịch Chuyên Nghiệp</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#050505',
+                        'brand-green': '#A9DF53',
+                        'brand-green-hover': '#8bc34a'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'neon': '0 0 20px rgba(169, 223, 83, 0.6)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #050505; color: #ffffff; scroll-behavior: smooth; }
+        .glass-panel { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        
+        .text-glow-green { text-shadow: 0 0 40px rgba(169, 223, 83, 0.6); }
+        .text-glow-white { text-shadow: 0 0 30px rgba(255, 255, 255, 0.3); }
+
+        /* Custom Scrollbar cho Desktop */
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #111; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #A9DF53; }
+
+        /* Ẩn scrollbar trên mobile để giao diện sạch hơn */
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Class hỗ trợ vuốt ngang mượt (Snap) */
+        .snap-x-mandatory {
+            scroll-snap-type: x mandatory;
+        }
+        .snap-center {
+            scroll-snap-align: center;
+        }
+    </style>
+</head>
+<body class="antialiased font-sans overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-dark/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-[1600px] mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
+            <div class="text-xl md:text-2xl font-black tracking-tighter uppercase text-white">DUY <span class="text-brand-green">UPTREND</span></div>
+            <a href="https://zalo.me/0984079899" class="hidden md:flex items-center gap-2 border border-brand-green/50 text-brand-green px-6 py-2 rounded-full font-bold text-sm hover:bg-brand-green hover:text-black transition duration-300 shadow-neon">
+                <i class="fa-solid fa-phone"></i> 0984.079.899
+            </a>
+            <a href="https://zalo.me/0984079899" class="md:hidden text-brand-green text-2xl">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+        </div>
+    </nav>
+
+    <header class="relative pt-28 pb-12 md:pt-32 md:pb-20 px-4 overflow-hidden min-h-[85vh] md:min-h-screen flex flex-col justify-center items-center">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[300px] md:w-[800px] h-[300px] md:h-[600px] bg-brand-green/5 rounded-full blur-[80px] md:blur-[120px] -z-10"></div>
+
+        <div class="w-full max-w-[1800px] mx-auto text-center px-2 md:px-4">
+            
+            <div class="inline-flex items-center border border-brand-green/30 bg-brand-green/5 px-4 py-1 md:px-5 md:py-2 rounded-full text-brand-green text-xs md:text-sm font-bold mb-6 md:mb-10 tracking-widest uppercase shadow-neon animate-pulse">
+                <i class="fa-solid fa-chart-line mr-2"></i> Tối ưu hóa lợi nhuận trong Uptrend
+            </div>
+            
+            <h1 class="text-4xl md:text-7xl lg:text-[5.5rem] xl:text-[6.5rem] font-black mb-6 md:mb-8 leading-[1.1] tracking-wide text-white text-glow-white whitespace-normal md:whitespace-nowrap">
+                <span class="block md:inline-block">TÍN HIỆU GIAO DỊCH</span><br class="hidden md:block">
+                <span class="text-brand-green mt-2 inline-block text-glow-green">CHUYÊN NGHIỆP</span>
+            </h1>
+            
+            <p class="text-gray-300 text-lg md:text-2xl mb-8 md:mb-12 max-w-3xl mx-auto font-light leading-relaxed px-4">
+                Chúng tôi cung cấp tín hiệu giao dịch chất lượng cao.<br class="hidden md:block">
+                Bạn chỉ còn việc <span class="text-brand-green font-black bg-brand-green/10 px-2 md:px-3 rounded border border-brand-green/20 shadow-neon">ENTER</span>!
+            </p>
+            
+            <div class="flex flex-col md:flex-row gap-4 md:gap-6 justify-center items-center w-full px-4 md:px-0">
+                <a href="#pricing" class="bg-brand-green text-black font-extrabold text-lg md:text-xl px-8 py-4 md:px-12 md:py-5 rounded-2xl hover:bg-white hover:scale-105 transition duration-300 shadow-neon w-full md:w-auto">
+                    XEM BẢNG GIÁ VIP <i class="fa-solid fa-arrow-down ml-2"></i>
+                </a>
+                <a href="https://zalo.me/0984079899" class="glass-panel text-white font-bold text-lg md:text-xl px-8 py-4 md:px-12 md:py-5 rounded-2xl hover:bg-white/10 w-full md:w-auto border border-gray-600 transition hover:border-brand-green">
+                    <i class="fa-brands fa-whatsapp mr-2 text-brand-green"></i> Tư vấn qua Zalo
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-12 md:py-24 px-4 bg-[#080808] relative border-t border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-10 md:gap-16 items-start md:items-center">
+            <div class="w-full md:w-1/2">
+                <h4 class="text-brand-green font-bold tracking-[0.2em] mb-4 uppercase text-xs md:text-sm flex items-center"><span class="w-8 h-[2px] bg-brand-green mr-4"></span>Giải pháp toàn diện</h4>
+                <h2 class="text-3xl md:text-5xl font-black mb-8 md:mb-10 leading-tight text-white">
+                    CHIẾN LƯỢC GIAO DỊCH <br> <span class="text-brand-green text-glow-green">HIỆU SUẤT CAO</span>
+                </h2>
+                
+                <div class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-6 md:pb-0 md:block md:space-y-10 hide-scrollbar -mx-4 px-4 md:mx-0 md:px-0">
+                    
+                    <div class="flex flex-col md:flex-row gap-4 md:gap-6 min-w-[85vw] md:min-w-0 snap-center bg-[#111] md:bg-transparent p-6 md:p-0 rounded-2xl md:rounded-none border border-white/5 md:border-0">
+                        <div class="w-12 h-12 md:w-14 md:h-14 rounded-xl bg-brand-green/10 flex items-center justify-center text-brand-green text-xl md:text-2xl font-bold flex-shrink-0 border border-brand-green/20 shadow-neon">1</div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold text-white mb-2">Chọn lọc cổ phiếu Leader</h3>
+                            <p class="text-gray-400 text-sm md:text-base leading-relaxed text-justify">Hệ thống lọc độc quyền tìm ra những mã có dòng tiền mạnh nhất, sức mạnh giá tốt nhất. Bạn chỉ nắm giữ cổ phiếu mạnh nhất thị trường.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col md:flex-row gap-4 md:gap-6 min-w-[85vw] md:min-w-0 snap-center bg-[#111] md:bg-transparent p-6 md:p-0 rounded-2xl md:rounded-none border border-white/5 md:border-0">
+                        <div class="w-12 h-12 md:w-14 md:h-14 rounded-xl bg-brand-green/10 flex items-center justify-center text-brand-green text-xl md:text-2xl font-bold flex-shrink-0 border border-brand-green/20 shadow-neon">2</div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold text-white mb-2">Kế hoạch giao dịch minh bạch</h3>
+                            <p class="text-gray-400 text-sm md:text-base leading-relaxed text-justify">Cung cấp rõ ràng: <b>Vùng Mua - Giá Mục Tiêu - Giá Cắt Lỗ</b>. Cập nhật Real-time khi khớp lệnh. Mọi hành động đều có kế hoạch trước.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col md:flex-row gap-4 md:gap-6 min-w-[85vw] md:min-w-0 snap-center bg-[#111] md:bg-transparent p-6 md:p-0 rounded-2xl md:rounded-none border border-white/5 md:border-0">
+                        <div class="w-12 h-12 md:w-14 md:h-14 rounded-xl bg-brand-green/10 flex items-center justify-center text-brand-green text-xl md:text-2xl font-bold flex-shrink-0 border border-brand-green/20 shadow-neon">3</div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold text-white mb-2">Quản trị rủi ro chuyên nghiệp</h3>
+                            <p class="text-gray-400 text-sm md:text-base leading-relaxed text-justify">Hướng dẫn phân bổ vốn (NAV) khoa học. Tuân thủ kỷ luật cắt lỗ để bảo vệ tài khoản. Giữ được tiền là bước đầu tiên để kiếm được tiền.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col md:flex-row gap-4 md:gap-6 min-w-[85vw] md:min-w-0 snap-center bg-[#111] md:bg-transparent p-6 md:p-0 rounded-2xl md:rounded-none border border-white/5 md:border-0">
+                        <div class="w-12 h-12 md:w-14 md:h-14 rounded-xl bg-brand-green/10 flex items-center justify-center text-brand-green text-xl md:text-2xl font-bold flex-shrink-0 border border-brand-green/20 shadow-neon">4</div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold text-white mb-2">Đồng hành & Tư vấn 1:1</h3>
+                            <p class="text-gray-400 text-sm md:text-base leading-relaxed text-justify">Không chỉ báo lệnh, tôi trực tiếp giải đáp thắc mắc, cơ cấu lại danh mục đang thua lỗ và chia sẻ kiến thức thực chiến.</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="md:hidden text-center text-gray-500 text-xs mt-2 italic animate-pulse"><i class="fa-solid fa-arrow-right"></i> Vuốt sang để xem thêm</div>
+            </div>
+
+            <div class="w-full md:w-1/2 relative mt-8 md:mt-0">
+                <div class="relative rounded-[2rem] md:rounded-[2.5rem] overflow-hidden border-2 border-brand-green/20 shadow-2xl group">
+                    <div class="absolute inset-0 bg-brand-green/10 opacity-0 group-hover:opacity-20 transition duration-500"></div>
+                    <img src="https://images.unsplash.com/photo-1611974765270-ca1258634369?q=80&w=1000&auto=format&fit=crop" alt="Trading System" class="w-full object-cover">
+                </div>
+                
+                <div class="absolute -bottom-6 -left-2 md:-bottom-8 md:-left-8 bg-[#151515] p-4 md:p-6 rounded-2xl border border-brand-green shadow-neon z-20 w-64 md:w-80 animate-bounce">
+                    <div class="flex items-center gap-4 mb-4 relative z-10">
+                        <div class="bg-brand-green text-black w-8 h-8 md:w-10 md:h-10 rounded-full flex items-center justify-center font-bold text-base md:text-lg"><i class="fa-solid fa-rocket"></i></div>
+                        <div>
+                            <p class="text-[10px] text-gray-400 font-bold uppercase tracking-wider">MỤC TIÊU</p>
+                            <p class="font-bold text-white text-xs md:text-sm">Tăng trưởng NAV bền vững</p>
+                        </div>
+                    </div>
+                    
+                    <div class="relative h-16 md:h-20 w-full mt-[-10px]">
+                        <svg viewBox="0 0 200 80" class="w-full h-full overflow-visible" preserveAspectRatio="none">
+                            <path d="M0 75 C 30 60, 50 40, 70 55 S 110 65, 140 30 S 170 35, 195 5" fill="none" stroke="#A9DF53" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="filter: drop-shadow(0px 0px 8px rgba(169, 223, 83, 0.6));"/>
+                            <path d="M185 5 L 195 5 L 192 15" fill="none" stroke="#A9DF53" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 md:py-24 px-4 bg-dark-card border-t border-white/5">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-10 md:mb-16">
+                <h2 class="text-2xl md:text-4xl font-black mb-4 text-white">DỊCH VỤ NÀY <span class="text-brand-green">DÀNH CHO AI?</span></h2>
+                <p class="text-gray-400 text-sm md:text-lg">Giải pháp được thiết kế tối ưu cho các nhóm nhà đầu tư</p>
+            </div>
+            
+            <div class="flex overflow-x-auto snap-x snap-mandatory md:grid md:grid-cols-3 gap-4 md:gap-8 pb-4 md:pb-0 hide-scrollbar -mx-4 px-4 md:mx-0 md:px-0">
+                <div class="min-w-[85vw] md:min-w-0 snap-center p-6 md:p-8 rounded-3xl glass-panel hover:-translate-y-2 transition duration-300 border-t-4 border-brand-green bg-[#151515]">
+                    <div class="w-14 h-14 md:w-16 md:h-16 bg-brand-green/10 rounded-2xl flex items-center justify-center text-brand-green text-2xl md:text-3xl mb-6 border border-brand-green/20 shadow-neon"><i class="fa-solid fa-user-graduate"></i></div>
+                    <h3 class="text-xl md:text-2xl font-bold mb-3 text-white">Nhà đầu tư F0</h3>
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed">Chưa có kiến thức nền tảng, lạc lối giữa "ma trận" thông tin. Cần người dẫn đường tin cậy để tránh mất tiền "học phí".</p>
+                </div>
+                <div class="min-w-[85vw] md:min-w-0 snap-center p-6 md:p-8 rounded-3xl glass-panel hover:-translate-y-2 transition duration-300 border-t-4 border-brand-green bg-[#151515]">
+                    <div class="w-14 h-14 md:w-16 md:h-16 bg-brand-green/10 rounded-2xl flex items-center justify-center text-brand-green text-2xl md:text-3xl mb-6 border border-brand-green/20 shadow-neon"><i class="fa-solid fa-chart-simple"></i></div>
+                    <h3 class="text-xl md:text-2xl font-bold mb-3 text-white">NĐT chưa hiệu quả</h3>
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed">Đã đầu tư lâu nhưng lãi ít lỗ nhiều. Thường xuyên mua đỉnh bán đáy do tâm lý yếu và thiếu phương pháp.</p>
+                </div>
+                <div class="min-w-[85vw] md:min-w-0 snap-center p-6 md:p-8 rounded-3xl glass-panel hover:-translate-y-2 transition duration-300 border-t-4 border-brand-green bg-[#151515]">
+                    <div class="w-14 h-14 md:w-16 md:h-16 bg-brand-green/10 rounded-2xl flex items-center justify-center text-brand-green text-2xl md:text-3xl mb-6 border border-brand-green/20 shadow-neon"><i class="fa-solid fa-business-time"></i></div>
+                    <h3 class="text-xl md:text-2xl font-bold mb-3 text-white">Người bận rộn</h3>
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed">Có vốn nhưng không có thời gian bám bảng điện 24/7. Cần hệ thống tín hiệu chất lượng để ủy thác phân tích.</p>
+                </div>
+            </div>
+            <div class="md:hidden text-center text-gray-500 text-xs mt-2 italic"><i class="fa-solid fa-arrow-right"></i> Vuốt để xem các đối tượng</div>
+        </div>
+    </section>
+
+    <section class="py-12 md:py-24 px-4 bg-dark">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-2xl md:text-4xl font-black text-center mb-10 md:mb-20 uppercase text-white">Bạn có đang gặp phải <span class="text-[#ef4444]">vấn đề này?</span></h2>
+            
+            <div class="flex overflow-x-auto snap-x snap-mandatory md:grid md:grid-cols-3 gap-4 md:gap-8 pb-6 md:pb-0 hide-scrollbar -mx-4 px-4 md:mx-0 md:px-0">
+                <div class="min-w-[75vw] md:min-w-0 snap-center p-6 md:p-8 rounded-3xl bg-[#111] border border-red-900/30 hover:border-red-500/50 transition group h-full">
+                    <div class="text-[#ef4444] text-3xl md:text-4xl mb-4 md:mb-6 group-hover:scale-110 transition duration-300"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <h4 class="font-bold text-lg md:text-xl text-gray-100 mb-2 md:mb-3">Quá tải thông tin</h4>
+                    <p class="text-gray-500 text-sm md:text-base">Thị trường quá nhiều mã, tin đồn khắp nơi. Bạn không biết tin ai, chọn mã nào là đúng giữa rừng thông tin nhiễu loạn.</p>
+                </div>
+                <div class="min-w-[75vw] md:min-w-0 snap-center p-6 md:p-8 rounded-3xl bg-[#111] border border-red-900/30 hover:border-red-500/50 transition group h-full">
+                    <div class="text-[#ef4444] text-3xl md:text-4xl mb-4 md:mb-6 group-hover:scale-110 transition duration-300"><i class="fa-regular fa-clock"></i></div>
+                    <h4 class="font-bold text-lg md:text-xl text-gray-100 mb-2 md:mb-3">Tín hiệu trễ & Mơ hồ</h4>
+                    <p class="text-gray-500 text-sm md:text-base">Khuyến nghị nước đôi "canh mua", "canh bán". Khi nhận được tin thì giá đã chạy mất.</p>
+                </div>
+                <div class="min-w-[75vw] md:min-w-0 snap-center p-6 md:p-8 rounded-3xl bg-[#111] border border-red-900/30 hover:border-red-500/50 transition group h-full">
+                    <div class="text-[#ef4444] text-3xl md:text-4xl mb-4 md:mb-6 group-hover:scale-110 transition duration-300"><i class="fa-solid fa-scale-unbalanced-flip"></i></div>
+                    <h4 class="font-bold text-lg md:text-xl text-gray-100 mb-2 md:mb-3">Giao dịch cảm tính</h4>
+                    <p class="text-gray-500 text-sm md:text-base">Lãi thì bán non, lỗ thì gồng đến cháy tài khoản. Không có kỷ luật quản trị vốn.</p>
+                </div>
+                <div class="min-w-[75vw] md:min-w-0 snap-center p-6 md:p-8 rounded-3xl bg-[#111] border border-red-900/30 hover:border-red-500/50 transition group h-full">
+                    <div class="text-[#ef4444] text-3xl md:text-4xl mb-4 md:mb-6 group-hover:scale-110 transition duration-300"><i class="fa-solid fa-arrow-trend-down"></i></div>
+                    <h4 class="font-bold text-lg md:text-xl text-gray-100 mb-2 md:mb-3">Hiệu quả kém</h4>
+                    <p class="text-gray-500 text-sm md:text-base">Tài khoản NAV dậm chân tại chỗ hoặc sụt giảm dù thị trường đang Uptrend.</p>
+                </div>
+                <div class="min-w-[75vw] md:min-w-0 snap-center p-6 md:p-8 rounded-3xl bg-[#111] border border-red-900/30 hover:border-red-500/50 transition group h-full">
+                    <div class="text-[#ef4444] text-3xl md:text-4xl mb-4 md:mb-6 group-hover:scale-110 transition duration-300"><i class="fa-solid fa-rotate"></i></div>
+                    <h4 class="font-bold text-lg md:text-xl text-gray-100 mb-2 md:mb-3">Mệt mỏi vì đổi Room</h4>
+                    <p class="text-gray-500 text-sm md:text-base">Tham gia hàng chục nhóm Zalo, đổi môi giới liên tục nhưng kết quả vẫn không đổi.</p>
+                </div>
+                <div class="min-w-[75vw] md:min-w-0 snap-center p-6 md:p-8 rounded-3xl bg-[#111] border border-red-900/30 hover:border-red-500/50 transition group h-full">
+                    <div class="text-[#ef4444] text-3xl md:text-4xl mb-4 md:mb-6 group-hover:scale-110 transition duration-300"><i class="fa-solid fa-user-shield"></i></div>
+                    <h4 class="font-bold text-lg md:text-xl text-gray-100 mb-2 md:mb-3">Mất niềm tin</h4>
+                    <p class="text-gray-500 text-sm md:text-base">Bị môi giới "quay phí", tư vấn mua bán liên tục không vì lợi ích của bạn.</p>
+                </div>
+            </div>
+            <div class="md:hidden text-center text-gray-500 text-xs mt-2 italic animate-pulse"><i class="fa-solid fa-arrow-right"></i> Vuốt để xem thêm</div>
+        </div>
+    </section>
+
+    <section class="py-12 md:py-24 px-4 bg-dark-card">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-10 md:mb-16">
+                <h2 class="text-2xl md:text-4xl font-black mb-4 text-white">TÍN HIỆU DUY CUNG CẤP <br> <span class="text-brand-green">SẼ NHƯ THẾ NÀO?</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto text-sm md:text-lg">Quy trình 4 bước khép kín từ lúc lên ý tưởng đến khi chốt lời về túi</p>
+            </div>
+
+            <div class="flex overflow-x-auto snap-x snap-mandatory md:grid md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 pb-6 md:pb-0 hide-scrollbar -mx-4 px-4 md:mx-0 md:px-0">
+                
+                <div class="min-w-[70vw] md:min-w-0 snap-center bg-[#1a1a1a] rounded-2xl p-4 md:p-5 border border-gray-800 hover:border-brand-green transition duration-300 flex flex-col h-full group">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-[#b91c1c] text-white font-bold flex items-center justify-center text-base md:text-lg shadow-lg">1</div>
+                        <h4 class="font-bold text-white text-xs md:text-sm uppercase">GỬI TÍN HIỆU MUA</h4>
+                    </div>
+                    <div class="w-full aspect-[9/16] bg-black rounded-lg mb-4 overflow-hidden border border-gray-700 relative">
+                        <img src="step1.jpg" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="hidden w-full h-full flex-col items-center justify-center text-center p-2 bg-gray-900">
+                            <i class="fa-regular fa-image text-4xl text-gray-600 mb-2"></i><span class="text-xs text-gray-500">step1.jpg</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-xs leading-relaxed mt-auto">Gửi tín hiệu mua/ Kế hoạch giao dịch chi tiết trước khi giao dịch.</p>
+                </div>
+
+                <div class="min-w-[70vw] md:min-w-0 snap-center bg-[#1a1a1a] rounded-2xl p-4 md:p-5 border border-gray-800 hover:border-brand-green transition duration-300 flex flex-col h-full group">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-[#b91c1c] text-white font-bold flex items-center justify-center text-base md:text-lg shadow-lg">2</div>
+                        <h4 class="font-bold text-white text-xs md:text-sm uppercase">KÍCH HOẠT LỆNH</h4>
+                    </div>
+                    <div class="w-full aspect-[9/16] bg-black rounded-lg mb-4 overflow-hidden border border-gray-700 relative">
+                        <img src="step2.jpg" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="hidden w-full h-full flex-col items-center justify-center text-center p-2 bg-gray-900">
+                            <i class="fa-regular fa-image text-4xl text-gray-600 mb-2"></i><span class="text-xs text-gray-500">step2.jpg</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-xs leading-relaxed mt-auto">Thông báo khi lệnh chờ mua được kích hoạt, đạt điều kiện mua.</p>
+                </div>
+
+                <div class="min-w-[70vw] md:min-w-0 snap-center bg-[#1a1a1a] rounded-2xl p-4 md:p-5 border border-gray-800 hover:border-brand-green transition duration-300 flex flex-col h-full group">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-[#b91c1c] text-white font-bold flex items-center justify-center text-base md:text-lg shadow-lg">3</div>
+                        <h4 class="font-bold text-white text-xs md:text-sm uppercase">CHỐT MỤC TIÊU 1</h4>
+                    </div>
+                    <div class="w-full aspect-[9/16] bg-black rounded-lg mb-4 overflow-hidden border border-gray-700 relative">
+                        <img src="step3.jpg" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="hidden w-full h-full flex-col items-center justify-center text-center p-2 bg-gray-900">
+                            <i class="fa-regular fa-image text-4xl text-gray-600 mb-2"></i><span class="text-xs text-gray-500">step3.jpg</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-xs leading-relaxed mt-auto">Khi đạt mục tiêu 1, mục tiêu 2, hoặc giá cutloss, Duy đều thông báo rõ ràng.</p>
+                </div>
+
+                <div class="min-w-[70vw] md:min-w-0 snap-center bg-[#1a1a1a] rounded-2xl p-4 md:p-5 border border-gray-800 hover:border-brand-green transition duration-300 flex flex-col h-full group">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-[#b91c1c] text-white font-bold flex items-center justify-center text-base md:text-lg shadow-lg">4</div>
+                        <h4 class="font-bold text-white text-xs md:text-sm uppercase">ĐÓNG DEAL & TỔNG KẾT</h4>
+                    </div>
+                    <div class="w-full aspect-[9/16] bg-black rounded-lg mb-4 overflow-hidden border border-gray-700 relative">
+                        <img src="step4.jpg" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="hidden w-full h-full flex-col items-center justify-center text-center p-2 bg-gray-900">
+                            <i class="fa-regular fa-image text-4xl text-gray-600 mb-2"></i><span class="text-xs text-gray-500">step4.jpg</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-xs leading-relaxed mt-auto">Thông báo đóng deal và tổng kết giao dịch.</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-8 md:mt-12">
+                <a href="#pricing" class="inline-block bg-brand-green text-black font-bold text-sm md:text-lg px-8 py-3 md:px-12 md:py-4 rounded-xl hover:bg-white transition shadow-neon transform hover:scale-105">
+                    TĂNG HIỆU QUẢ GIAO DỊCH NGAY HÔM NAY
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 md:py-24 px-4 bg-dark">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-2xl md:text-4xl font-black text-center mb-4 text-white uppercase">KẾT QUẢ THỰC TẾ TỪ KHÁCH HÀNG</h2>
+            <p class="text-center text-gray-400 mb-10 md:mb-16 text-sm md:text-lg">Người thật việc thật - Hiệu quả đã được kiểm chứng</p>
+            
+            <div class="flex overflow-x-auto snap-x snap-mandatory md:grid md:grid-cols-3 gap-4 md:gap-8 pb-6 md:pb-0 hide-scrollbar -mx-4 px-4 md:mx-0 md:px-0">
+                <div class="min-w-[60vw] md:min-w-0 snap-center aspect-[9/16] bg-[#111] rounded-3xl border-2 border-dashed border-gray-700 flex flex-col items-center justify-center p-4 hover:border-brand-green transition group cursor-pointer relative overflow-hidden shadow-xl">
+                    <img src="feedback1.jpg" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                    <div class="hidden w-full h-full flex-col items-center justify-center z-0">
+                        <div class="w-16 h-16 rounded-full bg-gray-800 flex items-center justify-center mb-4 group-hover:bg-brand-green group-hover:text-black transition">
+                            <i class="fa-solid fa-plus text-2xl"></i>
+                        </div>
+                        <p class="text-gray-500 text-center text-sm font-medium group-hover:text-brand-green">Chèn ảnh<br>feedback1.jpg</p>
+                    </div>
+                </div>
+                <div class="min-w-[60vw] md:min-w-0 snap-center aspect-[9/16] bg-[#111] rounded-3xl border-2 border-dashed border-gray-700 flex flex-col items-center justify-center p-4 hover:border-brand-green transition group cursor-pointer relative overflow-hidden shadow-xl">
+                    <img src="feedback2.jpg" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                    <div class="hidden w-full h-full flex-col items-center justify-center z-0">
+                        <div class="w-16 h-16 rounded-full bg-gray-800 flex items-center justify-center mb-4 group-hover:bg-brand-green group-hover:text-black transition">
+                            <i class="fa-solid fa-plus text-2xl"></i>
+                        </div>
+                        <p class="text-gray-500 text-center text-sm font-medium group-hover:text-brand-green">Chèn ảnh<br>feedback2.jpg</p>
+                    </div>
+                </div>
+                <div class="min-w-[60vw] md:min-w-0 snap-center aspect-[9/16] bg-[#111] rounded-3xl border-2 border-dashed border-gray-700 flex flex-col items-center justify-center p-4 hover:border-brand-green transition group cursor-pointer relative overflow-hidden shadow-xl">
+                    <img src="feedback3.jpg" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                    <div class="hidden w-full h-full flex-col items-center justify-center z-0">
+                        <div class="w-16 h-16 rounded-full bg-gray-800 flex items-center justify-center mb-4 group-hover:bg-brand-green group-hover:text-black transition">
+                            <i class="fa-solid fa-plus text-2xl"></i>
+                        </div>
+                        <p class="text-gray-500 text-center text-sm font-medium group-hover:text-brand-green">Chèn ảnh<br>feedback3.jpg</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 md:py-24 px-4 bg-[#0a0a0a] border-t border-white/5">
+        <div class="max-w-6xl mx-auto">
+            <div class="bg-[#111] rounded-[30px] md:rounded-[40px] border border-gray-800 p-6 md:p-16 flex flex-col md:flex-row gap-8 md:gap-16 items-center shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-brand-green/5 rounded-full blur-[100px] pointer-events-none"></div>
+
+                <div class="w-full md:w-5/12 shrink-0 relative z-10">
+                    <div class="relative group">
+                        <div class="absolute -inset-2 md:-inset-3 bg-brand-green rounded-[30px] opacity-20 blur-lg transition duration-500 group-hover:opacity-30"></div>
+                        <img src="duy-avatar.jpg" alt="Duy Uptrend Portrait" class="relative w-full rounded-[30px] shadow-2xl object-cover border-2 border-gray-700 aspect-[3/4]">
+                    </div>
+                </div>
+
+                <div class="w-full md:w-7/12 relative z-10">
+                    <div class="flex items-center gap-4 mb-4 md:mb-6">
+                        <span class="h-[3px] w-8 md:w-10 bg-brand-green"></span>
+                        <span class="text-brand-green font-bold text-xs md:text-sm tracking-[0.2em] uppercase">Founder Uptrend.vn</span>
+                    </div>
+                    <h2 class="text-3xl md:text-5xl font-black text-white mb-6 md:mb-8 leading-tight">Xin chào, tôi là <br> <span class="text-brand-green">Duy Uptrend</span></h2>
+                    
+                    <div class="text-gray-300 space-y-4 md:space-y-6 leading-relaxed text-justify text-base md:text-lg font-light">
+                        <p>
+                            Tôi đã từng là một F0, từng trải qua mọi cung bậc cảm xúc khốc liệt của thị trường. Tôi hiểu rằng, chìa khóa thành công không nằm ở việc "đoán đúng" xanh đỏ ngày mai, mà nằm ở <strong>Hệ thống giao dịch nhất quán</strong> và <strong>Kỷ luật thép</strong>.
+                        </p>
+                        <p>
+                            Với kinh nghiệm thực chiến nhiều năm nghiên cứu dòng tiền, tôi xây dựng <strong>Uptrend VIP</strong> không chỉ đơn thuần là một room báo lệnh. Đây là nơi tôi chia sẻ phương pháp đầu tư bài bản, minh bạch đã được kiểm chứng qua nhiều chu kỳ thị trường.
+                        </p>
+                        <p class="text-white font-medium italic border-l-4 border-brand-green pl-5 py-3 bg-white/5 rounded-r-lg text-sm md:text-base">
+                            "Tôi làm việc trực tiếp, đồng hành 1:1 cùng bạn. Sự thành công của bạn chính là uy tín của tôi."
+                        </p>
+                    </div>
+
+                    <div class="flex gap-8 md:gap-12 mt-8 md:mt-10 pt-8 md:pt-10 border-t border-gray-800">
+                        <div>
+                            <div class="text-3xl md:text-4xl font-black text-white">10<span class="text-brand-green">+</span></div>
+                            <div class="text-xs md:text-sm text-gray-500 font-bold uppercase mt-2 tracking-wider">Năm kinh nghiệm</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl md:text-4xl font-black text-white">200<span class="text-brand-green">+</span></div>
+                            <div class="text-xs md:text-sm text-gray-500 font-bold uppercase mt-2 tracking-wider">Khách hàng VIP</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-12 md:py-24 px-4 bg-[#050505]">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-center text-3xl md:text-5xl font-black mb-6 text-white">BẢNG GIÁ DỊCH VỤ <span class="text-brand-green">VIP</span></h2>
+            <p class="text-center text-gray-400 mb-10 md:mb-20 text-lg">Chọn gói phù hợp với nhu cầu đầu tư của bạn</p>
+
+            <div class="flex overflow-x-auto snap-x snap-mandatory md:overflow-visible md:grid md:grid-cols-3 gap-4 md:gap-8 items-stretch pb-10 pt-16 hide-scrollbar -mx-4 px-4 md:mx-0 md:px-0 md:pt-10">
+                
+                <div class="min-w-[85vw] md:min-w-0 snap-center glass-panel p-6 md:p-8 rounded-[2rem] border border-gray-800 hover:border-gray-600 transition h-full flex flex-col">
+                    <div class="text-center mb-8">
+                        <h3 class="text-xl font-bold text-white">GÓI TRIAL</h3>
+                        <p class="text-sm text-gray-500 mt-1">Trải nghiệm ý tưởng</p>
+                    </div>
+                    <div class="text-center mb-8 pb-8 border-b border-gray-800">
+                        <span class="text-4xl font-bold text-white">399.000đ</span><span class="text-gray-500">/tháng</span>
+                    </div>
+                    <ul class="space-y-5 text-sm text-gray-300 mb-8 flex-grow">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-brand-green mr-3"></i> Duy lọc các mã cổ phiếu đẹp và gửi liên tục trong ngày</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-brand-green mr-3"></i> Có điểm Mua / Mục tiêu / Cắt lỗ</li>
+                        <li class="flex items-center text-white"><i class="fa-solid fa-check text-brand-green mr-3"></i> Thoải mái lựa chọn set up bạn thích</li>
+                        <li class="flex items-center text-white"><i class="fa-solid fa-check text-brand-green mr-3"></i> NDT chủ động trong giao dịch</li>
+                        <li class="flex items-start text-yellow-500 text-xs italic mt-4 pt-4 border-t border-gray-700">
+                            <i class="fa-solid fa-triangle-exclamation mr-2 mt-1"></i> Gói không bao gồm tư vấn trực tiếp và báo quản trị trước/ trong và sau mua bán.
+                        </li>
+                    </ul>
+                    <a href="https://zalo.me/0984079899" class="block w-full py-4 rounded-xl border border-gray-600 text-center text-gray-300 font-bold hover:bg-white hover:text-black transition mt-auto">Đăng Ký Trial</a>
+                </div>
+
+                <div class="min-w-[85vw] md:min-w-0 snap-center relative bg-[#121212] p-8 md:p-10 rounded-[2.5rem] border-4 border-brand-green shadow-neon md:transform md:scale-110 z-10 flex flex-col h-full order-first md:order-none">
+                    <div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-[#FF4D4D] text-white text-sm font-black px-8 py-2 rounded-full uppercase tracking-wider shadow-lg whitespace-nowrap z-20">
+                        Best Seller
+                    </div>
+                    <div class="text-center mb-8 mt-4">
+                        <h3 class="text-3xl font-black text-[#bd6aff]">GÓI PRO MAX</h3>
+                        <p class="text-sm text-gray-400 mt-2">Đầu tư trọn gói & Học nghề</p>
+                    </div>
+                    <div class="text-center mb-10 pb-10 border-b border-brand-green/30 bg-[#1a1a1a] rounded-2xl py-8">
+                        <span class="text-5xl md:text-6xl font-black text-white">10 Triệu</span>
+                        <p class="text-brand-green font-bold text-lg mt-2">/ 12 tháng</p>
+                    </div>
+                    <ul class="space-y-6 text-base text-white mb-10 flex-grow">
+                        <li class="flex items-start"><i class="fa-solid fa-rocket text-blue-400 mr-3 mt-1 text-xl"></i> <span><b>Toàn bộ quyền lợi</b> Gói PRO</span></li>
+                        <li class="flex items-start"><i class="fa-solid fa-sack-dollar text-brand-green mr-3 mt-1 text-xl"></i> <span><b>Tiết kiệm 30%</b> so với mua lẻ</span></li>
+                        <li class="flex items-start bg-gray-800 p-4 rounded-xl border border-gray-700"><i class="fa-solid fa-graduation-cap text-brand-green mr-3 mt-1 text-xl"></i> <span class="text-gray-300"><b>TẶNG NGAY:</b> 30 Video Khóa học đầu tư thực chiến của Duy Uptrend.</span></li>
+                        <li class="flex items-start text-[#bd6aff] text-base italic mt-4 pt-4 border-t border-gray-700 font-bold">
+                            <i class="fa-solid fa-trophy mr-2 mt-1"></i> Mục tiêu dài hạn - Trở thành Master Trading
+                        </li>
+                    </ul>
+                    <a href="https://zalo.me/0984079899" class="block w-full py-5 rounded-xl bg-transparent border-2 border-[#bd6aff] text-[#bd6aff] text-center font-black text-xl hover:bg-[#bd6aff] hover:text-white transition shadow-[0_0_15px_rgba(189,106,255,0.4)] mt-auto transform hover:scale-105">Trở thành PRO MAX</a>
+                </div>
+
+                <div class="min-w-[85vw] md:min-w-0 snap-center bg-[#151515] p-6 md:p-8 rounded-[2rem] border-2 border-brand-green/50 shadow-[0_0_20px_rgba(169,223,83,0.1)] h-full flex flex-col">
+                    <div class="text-center mb-8">
+                        <h3 class="text-xl font-bold text-brand-green">GÓI PRO</h3>
+                        <p class="text-sm text-gray-500 mt-1">Ủy thác tư duy - Chỉ việc Enter</p>
+                    </div>
+                    <div class="text-center mb-8 pb-8 border-b border-gray-800">
+                        <span class="text-4xl font-bold text-white">3.333.000đ</span>
+                        <p class="text-gray-500 text-sm mt-2">3 Tháng (Chỉ ~30k/ngày)</p>
+                    </div>
+                    <ul class="space-y-5 text-sm text-gray-300 mb-8 flex-grow">
+                        <li class="flex items-start"><i class="fa-solid fa-crown text-brand-green mr-3 mt-1"></i> <span><b>Tín hiệu Full-Service:</b> Mua gì, bán khi nào, tỷ trọng bao nhiêu. Tôi lo hết.</span></li>
+                        <li class="flex items-start"><i class="fa-solid fa-shield-halved text-brand-green mr-3 mt-1"></i> <span><b>Quản trị rủi ro:</b> Theo sát danh mục sau mua.</span></li>
+                        <li class="flex items-start"><i class="fa-solid fa-handshake text-brand-green mr-3 mt-1"></i> <span><b>Tư vấn 1:1:</b> Hỏi là đáp trực tiếp.</span></li>
+                        <li class="flex items-start"><i class="fa-solid fa-gift text-brand-green mr-3 mt-1"></i> <span>Add vào <b>Room VIP</b> thực chiến.</span></li>
+                        <li class="flex items-start text-blue-400 text-xs font-bold italic"><i class="fa-solid fa-gem mr-2 mt-1"></i> <span>Hoàn tiền 100% trong 15 ngày đầu nếu không hài lòng!</span></li>
+                        <li class="flex items-start text-brand-green text-sm italic mt-4 pt-4 border-t border-gray-700 font-bold">
+                            <i class="fa-solid fa-thumbs-up mr-2 mt-1"></i> Bạn chỉ cần Enter và Tận hưởng
+                        </li>
+                    </ul>
+                    <a href="https://zalo.me/0984079899" class="block w-full py-4 rounded-xl bg-brand-green text-black text-center font-bold text-lg hover:bg-white transition shadow-lg mt-auto">ĐĂNG KÝ GÓI PRO</a>
+                </div>
+            </div>
+            <div class="md:hidden text-center text-gray-500 text-xs mt-2 italic animate-pulse"><i class="fa-solid fa-arrow-right"></i> Vuốt sang để xem các gói</div>
+        </div>
+    </section>
+
+    <section class="py-12 md:py-20 px-4 text-center bg-[#111]">
+        <div class="max-w-3xl mx-auto p-6 md:p-10 rounded-3xl border border-gray-800 bg-[#0a0a0a] shadow-2xl">
+            <div class="text-brand-green text-4xl md:text-5xl mb-4 md:mb-6"><i class="fa-solid fa-shield-cat"></i></div>
+            <h3 class="text-xl md:text-3xl font-black mb-4 text-white uppercase">CHƯƠNG TRÌNH BẢO VỆ KHÁCH HÀNG</h3>
+            <p class="text-gray-400 leading-relaxed mb-6 md:mb-8 text-sm md:text-lg text-justify md:text-center">
+                Chúng tôi cam kết <span class="text-white font-bold">hoàn tiền 100% trong vòng 15 ngày</span> nếu bạn không hài lòng vì bất kỳ lý do gì (áp dụng cho gói Pro & Pro Max). 
+                <br>Chúng tôi tự tin vào chất lượng tín hiệu và muốn bạn hoàn toàn an tâm khi trải nghiệm.
+            </p>
+            <a href="https://zalo.me/0984079899" class="inline-block px-8 py-3 border border-gray-600 rounded-full text-sm font-bold text-gray-300 hover:border-brand-green hover:text-brand-green hover:bg-brand-green/10 transition">Tìm hiểu thêm chính sách</a>
+        </div>
+    </section>
+
+    <section class="py-12 md:py-24 px-4 bg-dark">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-2xl md:text-4xl font-black text-center mb-10 md:mb-16 text-white uppercase">CÂU HỎI THƯỜNG GẶP</h2>
+            <div class="grid md:grid-cols-2 gap-4 md:gap-8">
+                <div class="bg-[#111] p-6 md:p-8 rounded-2xl border-l-4 border-brand-green hover:bg-[#151515] transition">
+                    <h3 class="font-bold text-white text-base md:text-lg mb-3 flex items-start"><i class="fa-solid fa-circle-question text-brand-green mt-1 mr-3 shrink-0"></i> Dịch vụ này dành cho ai?</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">👉 Dành cho nhà đầu tư cá nhân thiếu phương pháp, không có thời gian theo dõi bảng điện, hoặc muốn được đồng hành bài bản để nâng cao hiệu quả.</p>
+                </div>
+                <div class="bg-[#111] p-6 md:p-8 rounded-2xl border-l-4 border-brand-green hover:bg-[#151515] transition">
+                    <h3 class="font-bold text-white text-base md:text-lg mb-3 flex items-start"><i class="fa-solid fa-circle-question text-brand-green mt-1 mr-3 shrink-0"></i> Tín hiệu giao dịch được gửi qua đâu và có cập nhật liên tục không?</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">👉 Tín hiệu được gửi qua Zalo riêng, cập nhật theo thời gian thực từ lúc chờ mua – khớp lệnh – chốt lời/cắt lỗ. Và luôn gửi kế hoạch trước để khách hàng luôn chủ động.</p>
+                </div>
+                 <div class="bg-[#111] p-6 md:p-8 rounded-2xl border-l-4 border-brand-green hover:bg-[#151515] transition">
+                    <h3 class="font-bold text-white text-base md:text-lg mb-3 flex items-start"><i class="fa-solid fa-circle-question text-brand-green mt-1 mr-3 shrink-0"></i> Tín hiệu giao dịch có đảm bảo lợi nhuận?</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">👉 Không ai có thể đảm bảo lợi nhuận tuyệt đối, nhưng hệ thống tập trung vào kiểm soát rủi ro và tìm kiếm cơ hội với xác suất cao, minh bạch & có thống kê kết quả rõ ràng.</p>
+                </div>
+                <div class="bg-[#111] p-6 md:p-8 rounded-2xl border-l-4 border-brand-green hover:bg-[#151515] transition">
+                    <h3 class="font-bold text-white text-base md:text-lg mb-3 flex items-start"><i class="fa-solid fa-circle-question text-brand-green mt-1 mr-3 shrink-0"></i> Tôi muốn hỏi thêm mã ngoài danh mục?</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">👉 Bạn sẽ được tư vấn 1:1 riêng, có thể hỏi thêm bất kỳ mã nào bạn quan tâm để được đánh giá cụ thể.</p>
+                </div>
+                <div class="bg-[#111] p-6 md:p-8 rounded-2xl border-l-4 border-brand-green hover:bg-[#151515] transition">
+                    <h3 class="font-bold text-white text-base md:text-lg mb-3 flex items-start"><i class="fa-solid fa-circle-question text-brand-green mt-1 mr-3 shrink-0"></i> Tôi cần có kinh nghiệm đầu tư trước khi dùng dịch vụ này không?</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">👉 Không cần. Bạn chỉ cần biết thao tác cơ bản trên app chứng khoán. Mọi việc còn lại chúng tôi đã hướng dẫn và đồng hành chi tiết.</p>
+                </div>
+                <div class="bg-[#111] p-6 md:p-8 rounded-2xl border-l-4 border-brand-green hover:bg-[#151515] transition">
+                    <h3 class="font-bold text-white text-base md:text-lg mb-3 flex items-start"><i class="fa-solid fa-circle-question text-brand-green mt-1 mr-3 shrink-0"></i> Dịch vụ có chính sách dùng thử hay không?</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">👉 Chúng tôi không có chính sách dùng thử. Tuy nhiên Bạn sẽ được hoàn tiền 100% bất kể lý do gì trong 15 ngày nếu thấy không phù hợp (áp dụng với gói từ 3 tháng trở lên).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 md:py-16 border-t border-white/5 bg-dark text-center px-4 mb-20 md:mb-0">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="text-2xl md:text-3xl font-black mb-4 md:mb-6 uppercase">DUY <span class="text-brand-green">UPTREND</span></h3>
+            <p class="mb-6 md:mb-8 text-gray-500 text-base md:text-lg">Đơn giản hoá đầu tư</p>
+            <div class="bg-[#111] p-6 md:p-8 rounded-2xl border border-gray-800 text-sm text-gray-500 text-justify max-w-3xl mx-auto mb-8 leading-relaxed">
+                <strong class="text-gray-400 block mb-2 uppercase tracking-wider">MIỄN TRỪ TRÁCH NHIỆM:</strong>
+                Đầu tư chứng khoán luôn tiềm ẩn rủi ro. Hiệu suất trong quá khứ không đảm bảo kết quả trong tương lai. Các tín hiệu giao dịch được cung cấp dựa trên phân tích kỹ thuật và kinh nghiệm cá nhân của Duy Uptrend nhằm mục đích tham khảo. Nhà đầu tư chịu trách nhiệm hoàn toàn về quyết định mua bán của mình.
+            </div>
+            <p class="text-sm md:text-base text-gray-600">© 2025 Duy Uptrend. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="fixed bottom-0 left-0 w-full p-4 bg-black/90 backdrop-blur md:hidden z-50 border-t border-brand-green/30 pb-6">
+        <a href="https://zalo.me/0984079899" class="flex items-center justify-center w-full bg-brand-green text-black font-black text-lg py-3 rounded-xl shadow-neon animate-pulse">
+            <i class="fa-solid fa-comment-dots mr-2"></i> CHAT ZALO TƯ VẤN
+        </a>
+    </div>
+
+</body>
+</html>
